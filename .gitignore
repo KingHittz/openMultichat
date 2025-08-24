@@ -7,6 +7,7 @@ node_modules/
 client_secret.json
 youtube_token.json
 kick_token.json
+generate_token.json
 
 # VS Code and editor settings
 .vscode/
@@ -31,7 +32,7 @@ npm-debug.log*
 /dist/
 /build/
 
-# Ignore PowerShell scripts if not needed
+# Ignore PowerShell
 *.ps1
 
 # Ignore workspace state
