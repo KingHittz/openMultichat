@@ -1,0 +1,21 @@
+{
+  "name": "open-multichat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@retconned/kick-js": "^0.5.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^131.0.0",
+    "otplib": "^12.0.1",
+    "pusher-js": "^8.4.0",
+    "simple-oauth2": "^5.0.0",
+    "socket.io": "^4.7.5",
+    "tmi.js": "^1.8.5",
+    "ws": "^8.18.3"
+  }
+}

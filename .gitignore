@@ -1,0 +1,38 @@
+# Node.js dependencies
+node_modules/
+
+# Environment and secrets
+.env
+*.env
+client_secret.json
+youtube_token.json
+kick_token.json
+
+# VS Code and editor settings
+.vscode/
+
+# OS/Editor/IDE files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Build and log files
+*.log
+npm-debug.log*
+
+# Windows hidden folders
+*.vs/
+
+# Misc
+*.bak
+*.tmp
+
+# Ignore build artifacts
+/dist/
+/build/
+
+# Ignore PowerShell scripts if not needed
+*.ps1
+
+# Ignore workspace state
+.vs/
